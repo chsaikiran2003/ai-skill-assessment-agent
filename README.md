@@ -40,7 +40,7 @@ graph TD
 ## 🔗 Hackathon Submission Links
 - **Git Repository**: [https://github.com/chsaikiran2003/ai-skill-assessment-agent](https://github.com/chsaikiran2003/ai-skill-assessment-agent)
 - **Demo Video**: [Insert YouTube/Loom Link Here]
-- **Live Project Site**: [Insert Streamlit Share URL Here]
+- **Live Project Site**: [https://ai-skill-assessment-agent-saajtpl54gplmagrqo4aft.streamlit.app/](https://ai-skill-assessment-agent-saajtpl54gplmagrqo4aft.streamlit.app/)
 
 ---
 
