@@ -37,20 +37,39 @@ graph TD
     C -->|Final Output| H[Personalised Learning Plan & Report]
 ```
 
+## 🔗 Hackathon Submission Links
+- **Git Repository**: [https://github.com/chsaikiran2003/ai-skill-assessment-agent](https://github.com/chsaikiran2003/ai-skill-assessment-agent)
+- **Demo Video**: [Insert YouTube/Loom Link Here]
+- **Live Project Site**: [Insert Streamlit Share URL Here]
+
 ---
 
 ## Local Setup Instructions
 
 1. **Clone the repository**
+   ```bash
+   git clone https://github.com/chsaikiran2003/ai-skill-assessment-agent.git
+   cd ai-skill-assessment-agent
+   ```
+
 2. **Install dependencies**:
    ```bash
-   pip install streamlit requests pypdf2 docx2txt
+   pip install -r requirements.txt
    ```
-3. **Run the application**:
+
+3. **Set up Environment Variables**:
+   - Create a new file named `.env` in the root directory.
+   - Add your OpenRouter API key to the file like this:
+     ```
+     OPENROUTER_API_KEY="your_api_key_here"
+     ```
+
+4. **Run the application**:
    ```bash
    streamlit run app.py
    ```
-4. **Usage**:
+
+5. **Usage**:
    - Upload a sample Resume (PDF/TXT/DOCX).
    - Paste a sample Job Description.
    - Click "Start Assessment" and interact with the AI interviewer!
